@@ -1,41 +1,16 @@
-# Welcome
+# ANE10 Analoge Techniek 10
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+## Introductie
+In deze repository zijn de [cursushandleiding](Cursushandleiding_ELEANE10.pdf), de presentaties, oude tentamens en de lab-opdrachten opgenomen die bij de module ANE10 van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
-## Wiki features
+Let op: tijdens de collegeweken kunnen er nog labopdrachten en uitwerkingen toegevoegd c.q. gewijzigd worden. Check dus iedere week even opnieuw of er nog wijzigingen zijn. 
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+## Handouts van presentaties
+Hier komen de presentaties die tijdens het college gebruikt worden.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+## Opdrachten Practicum
+Hier komen de labopdrachten voor de practica
 
-Go ahead and try:
-
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/ane10.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+## Oude tentamens
+Hier komen de oude tentamens en het formuleblad.
