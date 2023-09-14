@@ -1,4 +1,4 @@
-# ANE10 Analoge Techniek 10
+# ANE10 Analoge Elektronica 10
 
 ## Introductie
 In deze repository zijn de [cursushandleiding](Cursushandleiding_ELEANE10.pdf), de presentaties, oude tentamens en de lab-opdrachten opgenomen die bij de module ANE10 van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
