@@ -19,8 +19,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Opdrachten Practicum
 | Lab  | Pdf  | Versie | Onderwerpen   |
 |-------------- | -------------- | -------------- | -------------- |
-| 1    | Volgt z.s.m. |    |   |
-| 2    | Volgt z.s.m. |    |   |
+| 1    | [Lab1.pdf](bestanden/Lab1.pdf) | 1.0   | PCB Design   |
+| 2    | [Lab2.pdf](bestanden/Lab2.pdf) | 1.0   | SMD Solderen |
 | 3    | Volgt z.s.m. |    |   |
 | 4    | Volgt z.s.m. |    |   |
 
