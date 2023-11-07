@@ -9,13 +9,19 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Handouts van presentaties
 | Week      | Presentatie  | Versie | Onderwerpen   | Lezen | Maken
 |-------------- | -------------- | -------------- | -------------- |-------------- |-------------- |
-| 1-2       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | Introductie, MOSFETs   | 3.1 t/m 3.3 | Ex: 1,2,3,4,5,6,7,8,12,13 -- TYU: 1,3,5,7,9,12,13 -- PS(lt-spice): 1,2 -- problems 1,2,5,6,10,13,14,20,21,26-35,50-52 |
+| 1-2       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | Introductie, MOSFETs   | 3.1 t/m 3.3 | Ex: 1,2,3,4,5,6,7,8,12,13 -- TYU: 1,3,5,7,9,12,13 -- PS: 1,2 -- Problems 1,2,5,6,10,13,14,20,21,26-35,50-52 |
 | 3       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | MOSFETs   | 4.1-4.6,4.8.1 | Volgt z.s.m. |
 | 4         | Volgt z.s.m. |1.0    | Opamps         |       |       |
 | 5-6       | Volgt z.s.m. |1.0    | Filters        |       |       |
 | 7-8       | Volgt z.s.m. |1.0    | Feedback       |       |       |
 
 
+N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
+
+- Exercise Problems : Ex
+- Test Your Understanding : TYU
+- PSpice Computer Analysis Exercise: PS (deze kun je uitvoeren met LT-Spice)
+- Problems
 
 ## Opdrachten Practicum
 | Lab  | Pdf  | Versie | Onderwerpen   |
