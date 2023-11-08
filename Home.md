@@ -1,5 +1,6 @@
-# ANE10 Analoge Elektronica 10
+[TOC]
 
+# ANE10 Analoge Elektronica 10
 ## Introductie
 In deze repository zijn de [cursushandleiding](bestanden/Cursushandleiding_ELEANE10.pdf), de presentaties, oude tentamens en de lab-opdrachten opgenomen die bij de module ANE10 van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
@@ -9,8 +10,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Handouts van presentaties
 | Week      | Presentatie  | Versie | Onderwerpen   | Lezen | Maken
 |-------------- | -------------- | -------------- | -------------- |-------------- |-------------- |
-| 1-2       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | Introductie, MOSFETs   | 3.1 t/m 3.3 | Ex: 1,2,3,4,5,6,7,8,12,13 -- TYU: 1,3,5,7,9,12,13 -- PS: 1,2 -- Problems 1,2,5,6,10,13,14,20,21,26-35,50-52 |
-| 3       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | MOSFETs   | 4.1-4.6,4.8.1 | Volgt z.s.m. |
+| 1-2       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | Introductie, MOSFETs   | 3.1 t/m 3.3 | Ex: 1,2,3,4,5,6,7,8,12,13 -- TYU: 1,3,5,7,9,12,13 -- PS: 1,2 -- Problems: 1,2,5,6,10,13,14,20,21,26-35,50-52 |
+| 3       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | MOSFETs   | 4.1 t/m 4.6, 4.8.1 | Volgt z.s.m. |
 | 4         | Volgt z.s.m. |1.0    | Opamps         |       |       |
 | 5-6       | Volgt z.s.m. |1.0    | Filters        |       |       |
 | 7-8       | Volgt z.s.m. |1.0    | Feedback       |       |       |
@@ -31,6 +32,14 @@ N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
 | 3    | Volgt z.s.m. |    |   |
 | 4    | Volgt z.s.m. |    |   |
 
+## LT-Spice
+Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
+
+Maak een model statement aan (met S) zoals in het figuur, en verander de waarde van elke NMOS of PMOS naar de naam van jouw model.
+
+![](figs/lt_spice_nmos_crop.png)
+
+In het boek worden k'_n en V_TN gebruikt. LT-Spice gebruikt hiervoor KP en Vto respectievelijk. De bovenstaande MOSFET heeft dan nu een K_n van 0.5 * 1.08m * 360/180 = 1.08mA/V^2
 
 ## Oude tentamens
 Hier komen de oude tentamens en het formuleblad.
