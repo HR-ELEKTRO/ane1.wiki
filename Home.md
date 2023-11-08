@@ -10,8 +10,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Handouts van presentaties
 | Week      | Presentatie  | Versie | Onderwerpen   | Lezen | Maken
 |-------------- | -------------- | -------------- | -------------- |-------------- |-------------- |
-| 1-2       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | Introductie, MOSFETs   | 3.1 t/m 3.3 | Ex: 1,2,3,4,5,6,7,8,12,13 -- TYU: 1,3,5,7,9,12,13 -- PS: 1,2 -- Problems: 1,2,5,6,10,13,14,20,21,26-35,50-52 |
-| 3       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | MOSFETs   | 4.1 t/m 4.6, 4.8.1 | Volgt z.s.m. |
+| 1       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | Introductie, MOSFETs   | 3.1 t/m 3.3 | **Ex:** 1-8,12,13 **TYU:** 1,3,5,7,9,12,13 **PS:** 1,2 **Problems:** 1,2,5,6,10,13,14,20,21,26-35,50-52 |
+| 2-3       | [Week1-3.pdf](bestanden/week1_1.pdf) |1.0    | MOSFETs   | 4.1 t/m 4.6, 4.8.1 | **Ex:** 1-10 **TYU:** 1-4,6,8-10 **Problem:** 1-5,8-10,13-18,26,30-34,36,44-48,68-69,80,82 |
 | 4         | Volgt z.s.m. |1.0    | Opamps         |       |       |
 | 5-6       | Volgt z.s.m. |1.0    | Filters        |       |       |
 | 7-8       | Volgt z.s.m. |1.0    | Feedback       |       |       |
