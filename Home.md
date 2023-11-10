@@ -24,6 +24,8 @@ N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
 - PSpice Computer Analysis Exercise: PS (deze kun je uitvoeren met LT-Spice)
 - Problems
 
+De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de stof. Kijk zelf welke opgaven je maakt want veel daarvan zijn dezelfde soort vragen. Maak dus keuzes als je tijd tekort komt.
+
 ## Opdrachten Practicum
 | Lab  | Pdf  | Versie | Onderwerpen   |
 |-------------- | -------------- | -------------- | -------------- |
