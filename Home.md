@@ -30,7 +30,7 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | Lab           | Pdf                               | Powerpoint        | Onderwerpen   |
 |-------------- | --------------                    | --------------    | --------------|
 | 1             | [Lab1.pdf](bestanden/Lab1.pdf)    | [Intro PCB](bestanden/PCB_Design_1.pptx)               | PCB Design    |
-| 2             | [Lab2.pdf](bestanden/Lab2.pdf)    | 1.0               | SMD Solderen  |
+| 2             | [Lab2.pdf](bestanden/Lab2.pdf)    |                   | SMD Solderen  |
 | 3             | Volgt z.s.m.                      |                   |               |
 | 4             | Volgt z.s.m.                      |                   |               |
 
