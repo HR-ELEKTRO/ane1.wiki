@@ -30,8 +30,8 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | Lab           | Pdf                               | Powerpoint                                | Onderwerpen           |
 |-------------- | --------------                    | --------------                            | --------------        |
 | 1             | [Lab1.pdf](bestanden/Lab1.pdf)    |[Intro PCB](bestanden/PCB_Design_1.pptx)   | PCB Design            |
-| 2             | [Lab2.pdf](bestanden/Lab2.pdf)    |[Intro PCB](bestanden/PCB_Design_2.pptx)   | SMD Solderen          |
-| 3             | [Lab3.pdf](bestanden/Lab3.pdf)    |[Intro PCB](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum   |
+| 2             | [Lab2.pdf](bestanden/Lab2.pdf)    |[PCB Richtlijnen](bestanden/PCB_Design_2.pptx)   | SMD Solderen          |
+| 3             | [Lab3.pdf](bestanden/Lab3.pdf)    |[Meetpracticum](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum   |
 | 4             | Volgt z.s.m.                      |                                           |                       |
 | 5             | Volgt z.s.m.                      |                                           |                       |
 
