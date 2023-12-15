@@ -13,7 +13,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | 1    | [Week1-3.pdf](bestanden/week1_1.pdf) | 1.0    | Introductie, MOSFETs | 3.1 t/m 3.3        | **Ex:** 1-8,12,13 **TYU:** 1,3,5,7,9,12,13 **PS:** 1,2 **Problems:** 1,2,5,6,10,13,14,20,21,26-35,50-52 |
 | 2-3  | [Week1-3.pdf](bestanden/week1_1.pdf) | 1.0    | MOSFETs              | 4.1 t/m 4.6, 4.8.1 | **Ex:** 1-10 **TYU:** 1-4,6,8-10 **Problem:** 1-5,8-10,13-18,26,30-34,36,44-48,68-69,80,82              |
 | 4    | [Week4.pdf](bestanden/week4.pdf)      | 1.0    | Opamps               | 9, 14              | **Problems H9:** 6,11,16,25,37,38,45,65,68  **Problems H14:** 5,9,10,13,15,43                           |
-| 6    | [Week6.pdf](bestanden/week6.pdf)      | 1.0    | Filters              | 15.1               | **problem:** 4,6,15,16,17,18                                                                            |
+| 6    | [Week6.pdf](bestanden/week6.pdf)      | 1.0    | Filters              | 15.1               | **Problems H15:** 4,6,15,16,17,18                                                                            |
 | 7-8  | Volgt z.s.m.                         | 1.0    | Feedback             |                    |                                                                                                         |
 
 
