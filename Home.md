@@ -46,3 +46,15 @@ In het boek worden k'_n en V_TN gebruikt. LT-Spice gebruikt hiervoor KP en Vto r
 
 ## Oude tentamens
 Hier komen de oude tentamens en het formuleblad.
+**N.B. Dit zijn oude tentamens, de inhoud is ondertussen veranderd (geen BJT transistor meer).**
+
+| Tentamen  | Uitwerking |
+|-------| ---------------|
+|[2019-01](oud/Tentamen_2019_januari.pdf)|[Uitwerking](oud/Tentamen_2019_januari_Antwoordmodel.pdf)|
+|[2019-04](oud/Hertentamen_2019_april.pdf)|[Uitwerking](oud/Hertentamen_2019_april_Antwoordmodel.pdf)|
+|[2020-01](oud/Tentamen_2020_januari.pdf)|[Uitwerking](oud/Tentamen_2020_januari_Antwoordmodel.pdf)|
+|[2020-04](oud/Tentamen_2020_april.pdf)|[Uitwerking](oud/Tentamen_2020_april_Antwoordmodel.pdf)|
+|[2021-01](oud/Tentamen_2021_januari.pdf)|[Uitwerking](oud/Tentamen_2021_januari_Antwoordmodel.pdf)|
+|[2021-04](oud/Tentamen_2021_april.pdf)|[Uitwerking](oud/Tentamen_2021_april_Antwoordmodel.pdf)|
+|[2022-01](oud/Tentamen_2022_januari.pdf)|[Uitwerking](oud/Tentamen_2022_januari_Antwoordmodel.pdf)|
+|[2023-01](oud/Tentamen_2023_januari.pdf)|[Uitwerking](oud/Tentamen_2023_januari_Antwoordmodel.pdf)|
