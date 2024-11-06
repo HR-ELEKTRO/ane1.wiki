@@ -14,7 +14,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | 2-3  | [Week1-3.pdf](bestanden/week1_1.pdf) | 1.0    | MOSFETs              | 4.1 t/m 4.6, 4.8.1 | **Ex:** 1-10 **TYU:** 1-4,6,8-10 **Problem:** 1-5,8-10,13-18,26,30-34,36,44-48,68-69,80,82              |
 | 4    | [Week4.pdf](bestanden/week4.pdf)     | 1.0    | Opamps               | 9, 14              | **Problems H9:** 6,11,16,25,37,38,45,65,68  **Problems H14:** 5,9,10,13,15,43                           |
 | 6    | [Week6.pdf](bestanden/week6.pdf)     | 1.0    | Filters              | 15.1               | **Problems H15:** 4,6,15,16,17,18                                                                       |
-| 7-8  | [Week7.pdf](bestanden/week7.pdf)     | 1.0    | Feedback             | 12.1 t/m 12.7      | **Problems H12:** 1-11,13,15,16,17,20,21,24,25,28,29,35,45,55,62        |
+| 7-8  | [Week7.pdf](bestanden/week7.pdf)     | 1.0    | Feedback             | 12.1 t/m 12.7      | **Problems H12:** 1-11,13,15,16,17,20,21,24,25,28,29,35,45,55,62                                        |
+
 
 
 N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
@@ -30,10 +31,10 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | Lab           | Pdf                               | Powerpoint                                    | Onderwerpen           |
 |-------------- | --------------                    | --------------                                | --------------        |
 | 1             | [Lab1.pdf](bestanden/Lab1.pdf)    |[Intro PCB](bestanden/PCB_Design_1.pptx)       | PCB Design            |
-| 2             | *Volgt nog*                       |[PCB Richtlijnen](bestanden/PCB_Design_2.pptx) | SMD Solderen          |
-| 3             | *Volgt nog*                       |[Meetpracticum](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum   |
-| 4             | *Volgt nog*                       | N.V.T.                                        | Meten aan het pcb     |
-| 5             | *Volgt nog*                       | N.V.T.                                        | Oscilloscoop          |
+| 2             | [Lab2.pdf](bestanden/Lab2.pdf)    |[PCB Richtlijnen](bestanden/PCB_Design_2.pptx) | SMD Solderen          |
+| 3             | [Lab3.pdf](bestanden/Lab3.pdf)    |[Meetpracticum](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum   |
+| 4             | [Lab4.pdf](bestanden/Lab4.pdf)    | N.V.T.                                        | Meten aan het pcb     |
+| ~~5~~             | ~~[Lab5.pdf](bestanden/Lab5.pdf)~~ Lab 5 is vervallen (2023-2024)    | N.V.T.                                        | ~~Oscilloscoop~~          |
 
 N.B. Na overleg is Lab 5 te komen vervallen en geel deel van het cijfer.
 
@@ -50,13 +51,14 @@ In het boek worden k'_n en V_TN gebruikt. LT-Spice gebruikt hiervoor KP en Vto r
 Hier komen de oude tentamens en het formuleblad.
 **N.B. Dit zijn oude tentamens, de inhoud is ondertussen veranderd (geen BJT transistor meer).**
 
-| Tentamen  | Uitwerking |
-|-------| ---------------|
-|[2019-01](oud/Tentamen_2019_januari.pdf)|[Uitwerking](oud/Tentamen_2019_januari_Antwoordmodel.pdf)|
-|[2019-04](oud/Hertentamen_2019_april.pdf)|[Uitwerking](oud/Hertentamen_2019_april_Antwoordmodel.pdf)|
-|[2020-01](oud/Tentamen_2020_januari.pdf)|[Uitwerking](oud/Tentamen_2020_januari_Antwoordmodel.pdf)|
-|[2020-04](oud/Tentamen_2020_april.pdf)|[Uitwerking](oud/Tentamen_2020_april_Antwoordmodel.pdf)|
-|[2021-01](oud/Tentamen_2021_januari.pdf)|[Uitwerking](oud/Tentamen_2021_januari_Antwoordmodel.pdf)|
-|[2021-04](oud/Tentamen_2021_april.pdf)|[Uitwerking](oud/Tentamen_2021_april_Antwoordmodel.pdf)|
-|[2022-01](oud/Tentamen_2022_januari.pdf)|[Uitwerking](oud/Tentamen_2022_januari_Antwoordmodel.pdf)|
-|[2023-01](oud/Tentamen_2023_januari.pdf)|[Uitwerking](oud/Tentamen_2023_januari_Antwoordmodel.pdf)|
+| Tentamen                                  | Uitwerking                                                 |
+| ----------------------------------------- | ---------------------------------------------------------- |
+| [2019-01](oud/Tentamen_2019_januari.pdf)  | [Uitwerking](oud/Tentamen_2019_januari_Antwoordmodel.pdf)  |
+| [2019-04](oud/Hertentamen_2019_april.pdf) | [Uitwerking](oud/Hertentamen_2019_april_Antwoordmodel.pdf) |
+| [2020-01](oud/Tentamen_2020_januari.pdf)  | [Uitwerking](oud/Tentamen_2020_januari_Antwoordmodel.pdf)  |
+| [2020-04](oud/Tentamen_2020_april.pdf)    | [Uitwerking](oud/Tentamen_2020_april_Antwoordmodel.pdf)    |
+| [2021-01](oud/Tentamen_2021_januari.pdf)  | [Uitwerking](oud/Tentamen_2021_januari_Antwoordmodel.pdf)  |
+| [2021-04](oud/Tentamen_2021_april.pdf)    | [Uitwerking](oud/Tentamen_2021_april_Antwoordmodel.pdf)    |
+| [2022-01](oud/Tentamen_2022_januari.pdf)  | [Uitwerking](oud/Tentamen_2022_januari_Antwoordmodel.pdf)  |
+| [2023-01](oud/Tentamen_2023_januari.pdf)  | [Uitwerking](oud/Tentamen_2023_januari_Antwoordmodel.pdf)  |
+| [2024-01](oud/Tentamen_2024_januari.pdf)  | [Uitwerking](oud/Tentamen_2024_januari_Antwoordmodel.pdf)  |
