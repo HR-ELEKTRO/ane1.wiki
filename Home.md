@@ -33,7 +33,7 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | 1             | [Lab1.pdf](bestanden/Lab1.pdf)    |[Intro PCB](bestanden/PCB_Design_1.pptx)       | PCB Design            |
 | 2             | [Lab2.pdf](bestanden/Lab2.pdf)    |[PCB Richtlijnen](bestanden/PCB_Design_2.pptx) | SMD Solderen          |
 | 3             | [Lab3.pdf](bestanden/Lab3.pdf)    |[Meetpracticum](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum   |
-| 4             | *Volgt nog*                       | N.V.T.                                        | Meten aan het pcb     |
+| 4             | [Lab4.pdf](bestanden/Lab4.pdf)    | N.V.T.                                        | Meten aan het pcb     |
 | 5             | *Volgt nog*                       | N.V.T.                                        | Oscilloscoop          |
 
 ## LT-Spice
