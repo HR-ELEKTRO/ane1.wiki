@@ -36,6 +36,8 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | 4             | [Lab4.pdf](bestanden/Lab4.pdf)    | N.V.T.                                        | Meten aan het pcb     |
 | 5             | [Lab5.pdf](bestanden/Lab5.pdf)    | N.V.T.                                        | Oscilloscoop          |
 
+[Bestanden.pdf](bestanden/bestanden.zip) voor Lab 5.
+
 ## LT-Spice
 Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
 
