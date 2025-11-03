@@ -28,16 +28,15 @@ N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
 De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de stof. Kijk zelf welke opgaven je maakt want veel daarvan zijn dezelfde soort vragen. Maak dus keuzes als je tijd tekort komt.
 
 ## Opdrachten Practicum
-| Lab | Pdf                            | Powerpoint                                     | Onderwerpen         |
-| --- | ------------------------------ | ---------------------------------------------- | ------------------- |
-| 1   | [Lab1.pdf](bestanden/Lab1.pdf) | [Intro PCB](bestanden/PCB_Design_1.pptx)       | PCB Design          |
-| 2   | [Lab2.pdf](bestanden/Lab2.pdf) | [PCB Richtlijnen](bestanden/PCB_Design_2.pptx) | SMD Solderen        |
-| 3   | [Lab3.pdf](bestanden/Lab3.pdf) | [Meetpracticum](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum |
-| 4   | [Lab4.pdf](bestanden/Lab4.pdf) | N.V.T.                                         | Meten aan het pcb   |
-| 5   | [Lab5.pdf](bestanden/Lab5.pdf) | N.V.T.                                         | Oscilloscoop        |
+| Lab           | Pdf                               | Powerpoint                                    | Onderwerpen           |
+|-------------- | --------------                    | --------------                                | --------------        |
+| 1             | [Lab1.pdf](bestanden/Lab1.pdf)    |[Intro PCB](bestanden/PCB_Design_1.pptx)       | PCB Design            |
+| 2             | [Lab2.pdf](bestanden/Lab2.pdf)    |[PCB Richtlijnen](bestanden/PCB_Design_2.pptx) | SMD Solderen          |
+| 3             | [Lab3.pdf](bestanden/Lab3.pdf)    |[Meetpracticum](bestanden/Meetpracticum.pptx)  | Basis Meetpracticum   |
+| 4             | [Lab4.pdf](bestanden/Lab4.pdf)    | N.V.T.                                        | Meten aan het pcb     |
+| 5             | [Lab5.pdf](bestanden/Lab5.pdf)    | N.V.T.                                        | Oscilloscoop          |
 
-
-N.B. Na overleg is Lab 5 te komen vervallen en geel deel van het cijfer.
+[Bestanden](bestanden/bestanden.zip) voor Lab 5.
 
 ## LT-Spice
 Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
