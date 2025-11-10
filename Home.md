@@ -28,15 +28,14 @@ N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
 De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de stof. Kijk zelf welke opgaven je maakt want veel daarvan zijn dezelfde soort vragen. Maak dus keuzes als je tijd tekort komt.
 
 ## Opdrachten Practicum
-| Lab | Pdf                                                                         | Powerpoint                                                                            | Onderwerpen         |
-| --- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------- |
-| 1   | [Lab1.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab1.pdf) | [Intro PCB](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/PCB_Design_1.pptx) | PCB Design          |
-| 2   | [Lab2.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab2.pdf) | [PCB Richtlijnen](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/PCB_Design_2.pptx) | SMD Solderen        |
-| 3   | [Lab3.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab3.pdf) | [Meetpracticum](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Meetpracticum.pptx) | Basis Meetpracticum |
-| 4   | [Lab4.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab4.pdf) | N.V.T.                                                                                | Meten aan het pcb   |
-| 5   | [Lab5.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab5.pdf) | N.V.T.                                                                                | Oscilloscoop        |
+| Lab | pdf                                                                         | Powerpoint                                                                                    | Onderwerpen                       |
+| --- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------         | -------------------               |
+| 1   | [Lab1.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab1.pdf) | [Intro PCB](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/PCB_Design_1.pptx)         | PCB Design                        |
+| 2   | *volgt nog*                                                                 | [PCB Richtlijnen](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/PCB_Design_2.pptx)   | Oscilloscoop + Uitleg PCB-opdracht|
+| 3   | *volgt nog*                                                                 | [Meetpracticum](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Meetpracticum.pptx)    | Basis Meetpracticum               |
+| 4   | *volgt nog*                                                                 | N.V.T.                                                                                        | Meten aan het pcb                 |
 
-[Bestanden](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/bestanden.zip) voor Lab 5.
+[Bestanden](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/bestanden.zip) voor Lab 2.
 
 ## LT-Spice
 Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
