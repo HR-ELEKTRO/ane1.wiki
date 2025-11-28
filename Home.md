@@ -35,8 +35,6 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | 3   | *volgt nog*                                                                 | [Meetpracticum](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Meetpracticum.pptx)    | Basis Meetpracticum               |
 | 4   | *volgt nog*                                                                 | N.V.T.                                                                                        | Meten aan het pcb                 |
 
-[Bestanden](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/bestanden.zip) voor Lab 2.
-
 ## LT-Spice
 Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
 
