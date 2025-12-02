@@ -48,8 +48,8 @@ In het boek worden k'_n en V_TN gebruikt. LT-Spice gebruikt hiervoor KP en Vto r
 Hier komen de oude tentamens en het formuleblad.
 **N.B. Dit zijn oude tentamens, de inhoud is ondertussen veranderd (geen BJT transistor meer).**
 
-| Tentamen                                  | Uitwerking                                                 |
-| ----------------------------------------- | ---------------------------------------------------------- |
+| Tentamen                                                                               | Uitwerking                                                                                              |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | [2019-01](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2019_januari.pdf)  | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2019_januari_Antwoordmodel.pdf)  |
 | [2019-04](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Hertentamen_2019_april.pdf) | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Hertentamen_2019_april_Antwoordmodel.pdf) |
 | [2020-01](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2020_januari.pdf)  | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2020_januari_Antwoordmodel.pdf)  |
@@ -59,3 +59,5 @@ Hier komen de oude tentamens en het formuleblad.
 | [2022-01](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2022_januari.pdf)  | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2022_januari_Antwoordmodel.pdf)  |
 | [2023-01](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2023_januari.pdf)  | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2023_januari_Antwoordmodel.pdf)  |
 | [2024-01](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2024_januari.pdf)  | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2024_januari_Antwoordmodel.pdf)  |
+| [2025-01](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2025_januari.pdf)  | [Uitwerking](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/oud/Tentamen_2025_januari_Antwoordmodel.pdf)  |
+
