@@ -35,7 +35,7 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | 3   | [Lab3.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab3.pdf) | [Meetpracticum](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Meetpracticum.pptx)    | Basis Meetpracticum               |
 | 4   | *volgt nog*                                                                 | N.V.T.                                                                                        | Meten aan het pcb                 |
 
-## LT-Spice
+## LT-Spice 
 Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
 
 Maak een model statement aan (met S) zoals in het figuur, en verander de waarde van elke NMOS of PMOS naar de naam van jouw model.
