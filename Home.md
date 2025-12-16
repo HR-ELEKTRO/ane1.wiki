@@ -22,7 +22,7 @@ N.B. Het boek heeft in de hoofdstukken verschillende typen opgaven verweven:
 
 - Exercise Problems : Ex
 - Test Your Understanding : TYU
-- PSpice Computer Analysis Exercise: PS (deze kun je uitvoeren met LT-Spice)
+- PSpice Computer Analysis Exercise: PS (deze kun je uitvoeren met LTSpice)
 - Problems
 
 De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de stof. Kijk zelf welke opgaven je maakt want veel daarvan zijn dezelfde soort vragen. Maak dus keuzes als je tijd tekort komt.
@@ -33,16 +33,16 @@ De genoemde opgaven bij de kolom *Maken* zijn opgaven die geschikt zijn voor de 
 | 1   | [Lab1.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab1.pdf) | [Intro PCB](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/PCB_Design_1.pptx)         | PCB Design                        |
 | 2   | [Lab2.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab2.pdf) | [PCB Richtlijnen](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/PCB_Design_2.pptx)   | Oscilloscoop + Uitleg PCB-opdracht|
 | 3   | [Lab3.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab3.pdf) | [Meetpracticum](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Meetpracticum.pptx)    | Basis Meetpracticum               |
-| 4   | *volgt nog*                                                                 | N.V.T.                                                                                        | Meten aan het pcb                 |
+| 4   | [Lab4.pdf](https://bytebucket.org/HR_ELEKTRO/ane10/wiki/bestanden/Lab4.pdf) | **Neem de MSP430 mee naar dit practicum**                                                     | Meten aan het pcb                 |
 
-## LT-Spice 
-Je kunt in LT-Spice ook zelf het simpele MOSFET model toepassen. 
+## LTSpice 
+Je kunt in LTSpice ook zelf het simpele MOSFET model toepassen. 
 
 Maak een model statement aan (met S) zoals in het figuur, en verander de waarde van elke NMOS of PMOS naar de naam van jouw model.
 
 ![](figs/lt_spice_nmos_crop.png)
 
-In het boek worden k'_n en V_TN gebruikt. LT-Spice gebruikt hiervoor KP en Vto respectievelijk. De bovenstaande MOSFET heeft dan nu een K_n van 0.5 * 1.08m * 360/180 = 1.08mA/V^2
+In het boek worden k'_n en V_TN gebruikt. LTSpice gebruikt hiervoor KP en Vto respectievelijk. De bovenstaande MOSFET heeft dan nu een K_n van 0.5 * 1.08m * 360/180 = 1.08mA/V^2
 
 ## Oude tentamens
 Hier komen de oude tentamens en het formuleblad.
